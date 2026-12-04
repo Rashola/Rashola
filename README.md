@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Rashola
+- 👋 Hi, I’m Rashidat Olawunmi (@Rashola)
 - 👀 I’m interested in ...Data Analysis 
 - 🌱 I’m currently learning ...Python 
 - 💞️ I’m looking to collaborate on ...Python for Data Analysis 
